@@ -1,0 +1,151 @@
+{
+  "files": 29,
+  "byteEquality": "PASS",
+  "hashes": [
+    {
+      "editor": "Assets/Levels/Sewer/Auto_Sand_L4.lvl",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Auto_Sand_L4.lvl",
+      "sha256": "0ecec03f4847c668b76becade89eba7b90ffe6f923fb90233cbdeb2ab3f3499c"
+    },
+    {
+      "editor": "Assets/MovingColumnLevels/Sewer/Auto_Sand_L4.lvl",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\MovingColumnLevels\\Sewer\\Auto_Sand_L4.lvl",
+      "sha256": "63754cd247c486c6c44e4d9f83938c7728ca105790d2545dea9c1df43c8c1e81"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Alligators/Auto_Sand_L4Alligators.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Alligators\\Auto_Sand_L4Alligators.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Anemones/Auto_Sand_L4Anemones.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Anemones\\Auto_Sand_L4Anemones.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Bats/Auto_Sand_L4Bats.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Bats\\Auto_Sand_L4Bats.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/BeePots/Auto_Sand_L4BeePots.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\BeePots\\Auto_Sand_L4BeePots.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Birds/Auto_Sand_L4Birds.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Birds\\Auto_Sand_L4Birds.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/DepthBorderBoxes/Auto_Sand_L4DepthBorderBoxes.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\DepthBorderBoxes\\Auto_Sand_L4DepthBorderBoxes.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/DogBorderBoxes/Auto_Sand_L4DogBorderBoxes.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\DogBorderBoxes\\Auto_Sand_L4DogBorderBoxes.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Dogs/Auto_Sand_L4Dogs.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Dogs\\Auto_Sand_L4Dogs.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/FallingRocks/Auto_Sand_L4FallingRocks.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\FallingRocks\\Auto_Sand_L4FallingRocks.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/MagicFish/Auto_Sand_L4MagicFish.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\MagicFish\\Auto_Sand_L4MagicFish.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/MovingColumns/Auto_Sand_L4MovingColumns.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\MovingColumns\\Auto_Sand_L4MovingColumns.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/MovingPlatforms/Auto_Sand_L4MovingPlatforms.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\MovingPlatforms\\Auto_Sand_L4MovingPlatforms.txt",
+      "sha256": "c067424e9792002f61d1ec5cab30db27c97fe2a250addc019fece38f7567310b"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Piranha/Auto_Sand_L4Piranha.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Piranha\\Auto_Sand_L4Piranha.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Pufferfish/Auto_Sand_L4Pufferfish.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Pufferfish\\Auto_Sand_L4Pufferfish.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/RatBorderBoxes/Auto_Sand_L4RatBorderBoxes.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\RatBorderBoxes\\Auto_Sand_L4RatBorderBoxes.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Rats/Auto_Sand_L4Rats.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Rats\\Auto_Sand_L4Rats.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/SandPlatforms/Auto_Sand_L4SandPlatforms.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\SandPlatforms\\Auto_Sand_L4SandPlatforms.txt",
+      "sha256": "11f664e4e384e488b244ea58b22291d5bf3a818e449e1d7170ed09c301cc24ae"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/SandTiles/Auto_Sand_L4SandTiles.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\SandTiles\\Auto_Sand_L4SandTiles.txt",
+      "sha256": "99734aed239bb22861db49012f2e236d4f5cf2c2791521749831485af6d2353f"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/ScorpionBorderBoxes/Auto_Sand_L4ScorpionBorderBoxes.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\ScorpionBorderBoxes\\Auto_Sand_L4ScorpionBorderBoxes.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Scorpions/Auto_Sand_L4Scorpions.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Scorpions\\Auto_Sand_L4Scorpions.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/SpiderBorderBoxes/Auto_Sand_L4SpiderBorderBoxes.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\SpiderBorderBoxes\\Auto_Sand_L4SpiderBorderBoxes.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Spiders/Auto_Sand_L4Spiders.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Spiders\\Auto_Sand_L4Spiders.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Spikes/Auto_Sand_L4Spikes.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Spikes\\Auto_Sand_L4Spikes.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Switches/Auto_Sand_L4Switches.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Switches\\Auto_Sand_L4Switches.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/ToggleDoors/Auto_Sand_L4ToggleDoors.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\ToggleDoors\\Auto_Sand_L4ToggleDoors.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/Waterfalls/Auto_Sand_L4Waterfalls.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\Waterfalls\\Auto_Sand_L4Waterfalls.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    },
+    {
+      "editor": "Assets/Beasties/BeastieLevelData/WaterSpouts/Auto_Sand_L4WaterSpouts.txt",
+      "game": "C:\\cat_game\\Proto\\app\\src\\main\\assets\\Beasties\\WaterSpouts\\Auto_Sand_L4WaterSpouts.txt",
+      "sha256": "9230e492e8df3bf134d4981a7fd237763890e76c828fc989af946f0740975bcb"
+    }
+  ]
+}
