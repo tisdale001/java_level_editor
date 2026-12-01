@@ -146,6 +146,7 @@ public class LevelEditor {
     public static final int WATERFALL = 68;
     public static final int FALLING_ROCK = 69;
     public static final int SAND_PLATFORM = 70;
+    public static final int BEE_POT_CEILING = 71;
     public static final ArrayList<Integer> snapIntoPlaceBeasties = new ArrayList<>(Arrays.asList(ANEMONE_FLOOR, ANEMONE_LEFT_WALL, ANEMONE_CEILING, ANEMONE_RIGHT_WALL,
         SPIDER_FLOOR_RIGHT, SPIDER_FLOOR_LEFT, SPIDER_CEILING_RIGHT, SPIDER_CEILING_LEFT, SPIDER_LEFT_WALL_UP, SPIDER_LEFT_WALL_DOWN, SPIDER_RIGHT_WALL_UP,
         SPIDER_RIGHT_WALL_DOWN, SPIDER_BORDER_BOX, RAT_RIGHT, RAT_LEFT, RAT_BORDER_BOX_RIGHT, RAT_BORDER_BOX_LEFT, SPIKES_UP, SPIKES_DOWN, DOG_RIGHT, DOG_LEFT,
@@ -159,7 +160,7 @@ public class LevelEditor {
     public static final ArrayList<Integer> enlargeToThreeByTwoBeasties = new ArrayList<>(Arrays.asList(SAND_PLATFORM));
     public static final ArrayList<Integer> waterSpoutBeasties = new ArrayList<>(Arrays.asList(WATER_SPOUT_RIGHT, WATER_SPOUT_LEFT, WATER_SPOUT_UP, WATER_SPOUT_DOWN));
     public static final ArrayList<Integer> waterCurrentBeasties = new ArrayList<>(Arrays.asList(WATER_CURRENT_RIGHT, WATER_CURRENT_LEFT, WATER_CURRENT_UP, WATER_CURRENT_DOWN));
-    public static final ArrayList<Integer> enlargeToFourByOneHorizontallyBeasties = new ArrayList<>(Arrays.asList(BEE_POT));
+    public static final ArrayList<Integer> enlargeToFourByOneHorizontallyBeasties = new ArrayList<>(Arrays.asList(BEE_POT, BEE_POT_CEILING));
     public static final ArrayList<Integer> sandBeasties = new ArrayList<>(Arrays.asList(SAND_LEFT_BORDER, SAND_LEFT, SAND_RIGHT, SAND_RIGHT_BORDER));
     public static final ArrayList<Integer> movingPlatformBeasties = new ArrayList<>(Arrays.asList(MOVING_PLATFORM_TILE));
     public static final ArrayList<Integer> movingPlatformBorderBoxBeasties = new ArrayList<>(Arrays.asList(MOVING_PLATFORM_BORDER_BOX_TILE));
@@ -384,6 +385,17 @@ public class LevelEditor {
         // Sand platforms
         BeastieTileSet beastieTileSet71 = createBeastieTileSet("Assets/Beasties/SpriteSheets/sand_platform_tile.png", 1, 1, 122, 122, scaledTileWidth, scaledTileHeight, 0, 0);
         beastieTileSetArr.add(beastieTileSet71);
+        // Append to preserve every existing palette/save ID.
+        BufferedImage floorPot = beastieTileSet37.getBeastieTileArr().get(0).getImage();
+        BufferedImage ceilingPot = new BufferedImage(floorPot.getWidth(), floorPot.getHeight(), BufferedImage.TYPE_INT_ARGB);
+        for (int y = 0; y < floorPot.getHeight(); y++) {
+            for (int x = 0; x < floorPot.getWidth(); x++) {
+                ceilingPot.setRGB(x, y, floorPot.getRGB(x, floorPot.getHeight() - 1 - y));
+            }
+        }
+        BeastieTileSet ceilingPotSet = new BeastieTileSet();
+        ceilingPotSet.addBeastieTile(new BeastieTile(ceilingPot));
+        beastieTileSetArr.add(ceilingPotSet);
     }
 
     private void createTileSetArrays() {

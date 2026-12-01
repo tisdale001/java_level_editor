@@ -217,7 +217,7 @@ public class LevelTileGridPanel extends JPanel {
         ArrayList<Integer> waterSpoutArr = new ArrayList<>(Arrays.asList(levelEditor.WATER_SPOUT_RIGHT, levelEditor.WATER_SPOUT_LEFT, levelEditor.WATER_SPOUT_UP,
             levelEditor.WATER_SPOUT_DOWN));
         this.beastieNamesToConstantsMap.put("WaterSpouts", waterSpoutArr);
-        ArrayList<Integer> beePotArr = new ArrayList<>(Arrays.asList(levelEditor.BEE_POT));
+        ArrayList<Integer> beePotArr = new ArrayList<>(Arrays.asList(levelEditor.BEE_POT, levelEditor.BEE_POT_CEILING));
         this.beastieNamesToConstantsMap.put("BeePots", beePotArr);
         ArrayList<Integer> spikesArr = new ArrayList<>(Arrays.asList(levelEditor.SPIKES_UP, levelEditor.SPIKES_DOWN));
         this.beastieNamesToConstantsMap.put("Spikes", spikesArr);
